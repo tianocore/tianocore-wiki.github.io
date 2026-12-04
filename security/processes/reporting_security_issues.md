@@ -71,6 +71,45 @@ grading.
 The Tianocore Infosec team uses the following flow to evaluate items
 ![Tianocore Security Issue Evaluation Flowchart](https://github.com/jwang36/tianocore.github.io/raw/master/security/flowchart.svg?sanitize=true)
 
+## Security Bugs Discovered Using AI
+
+If an AI tool directly identifies a security vulnerability in TianoCore code, the vulnerability is treated as public
+information once reported and confirmed by a member of TianoCore Infosec in the GHSA item. Any public work related to
+the finding **must not** begin until Infosec has explicitly confirmed the report as an AI-discovered issue in the GHSA
+item. This includes the AI tool using standard, public analysis tools and fuzzers to find the issue. Industry experience
+has shown that vulnerabilities discovered through AI-discovered analysis often surface independently across multiple
+parties within a short period of time, so delaying public acknowledgment mainly increases the period during which others
+may be aware of the issue while no fix is available. Reports selected to fall in this category are not eligible for the
+standard 60-day embargo described in the GHSA process.
+
+The GHSA remains private until the fix is merged into the main (master) branch.
+
+Do not publish detailed reproduction steps or exploit methods for an AI-discovered issue outside of GHSA. It is
+acceptable to note that a reproduction method exists though. Be prepared to provide it privately, through GHSA, upon
+request.
+
+If the AI tool did not directly identify the vulnerability, and was only used to generate reproduction code, test cases,
+or other supporting artifacts for an issue found through other means, the report follows the standard disclosure process
+described above, including the existing embargo option.
+
+To help the Infosec group review AI-discovered reports quickly, please also ensure the following information is included:
+
+- Whether the issue was discovered by an AI tool.
+- The affected version or commit hash, confirmed against the current code.
+- Whether you reproduced the issue and how, or a clear note that you could not.
+- The specific package, file, function, and lines involved, and the actual impact rather than a speculative one.
+- A short, simple summary at the top, before any supporting detail.
+- The AI tool or model and version used to identify the finding.
+
+AI tends to generate very verbose reports. Reducing the bloat and focusing on the key information listed above helps the
+Infosec group quickly understand and act on the report.
+
+Reports missing this information will take longer to review and may be sent back for more detail before the Infosec
+group can act on them.
+
+This is in addition to, and does not replace, the existing guidance above to analyze AI-generated results, include
+proof-of-concept or exploit code where possible, and provide a CVSS score.
+
 ## Security Advisories
 
 List of current EDK II Security Advisories can be found at:

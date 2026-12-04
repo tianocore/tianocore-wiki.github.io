@@ -2,8 +2,16 @@
 
 |Component|CVE|Publication Date|EDK Impact|EDK2 Assessment|
 |---------|---|----------------|----------|---------------|
+|OpenSSL|[CVE-2026-120665](https://openssl-library.org/news/vulnerabilities/#CVE-2026-120665)|12/1/2026|No|Not a problem for EDK2. EDK2 uses OpenSSL 3.X and does not support OpenSSL 4.0.|
+|OpenSSL|[CVE-2026-120666](https://openssl-library.org/news/vulnerabilities/#CVE-2026-120666)|12/1/2026|No|Not a problem for EDK2. AES-SIV is disabled by default in CryptoPkg configuration.|
+|OpenSSL|[CVE-2026-120667](https://openssl-library.org/news/vulnerabilities/#CVE-2026-120667)|12/1/2026|No|Not a problem for EDK2. EDK2 uses OpenSSL 3.X and does not support OpenSSL 4.0.|
+|OpenSSL|[CVE-2026-123780](https://openssl-library.org/news/vulnerabilities/#CVE-2026-123780)|12/1/2026|No|Not a problem for EDK2. EDK2 uses OpenSSL 3.X and does not support OpenSSL 4.0.|
+|OpenSSL|[CVE-2026-84785](https://openssl-library.org/news/vulnerabilities/#CVE-2026-84785)|11/24/2026|No|Not a problem for EDK2. EDK2 does not support QUIC.|
+|OpenSSL|[CVE-2026-84786](https://openssl-library.org/news/vulnerabilities/#CVE-2026-84786)|11/24/2026|No|Not a problem for EDK2. EDK2 does not support DANE.|
+|OpenSSL|[CVE-2026-107494](https://openssl-library.org/news/vulnerabilities/#CVE-2026-107494)|11/24/2026|No|Not a problem for EDK2. EDK2 does not support QUIC.|
+|OpenSSL|[CVE-2026-121482](https://openssl-library.org/news/vulnerabilities/#CVE-2026-121482)|11/24/2026|No|Not a problem for EDK2. TlsLib uses cached CRL distribution-point names and will not trigger this defect.|
 |OpenSSL|[CVE-2026-35190](https://openssl-library.org/news/vulnerabilities/#CVE-2026-35190)|11/17/2026|No|Not a problem for EDK2. TlsLib does not expose the Suite B certificate flag.|
-|OpenSSL|[CVE-2026-107493](https://openssl-library.org/news/vulnerabilities/#CVE-2026-107493)|11/17/2026|No|Not a problem for EDK2. CryptoPkg does not support PEM-formatted X509 certificates.|
+|OpenSSL|[CVE-2026-107493](https://openssl-library.org/news/vulnerabilities/#CVE-2026-107493)|11/17/2026|No|Not a problem for EDK2. TlsLib and BaseCryptLib APIs do not supply non-NULL stack and will not trigger this defect.|
 |OpenSSL|[CVE-2026-124709](https://openssl-library.org/news/vulnerabilities/#CVE-2026-124709)|11/17/2026|No|Not a problem for EDK2. EDK2 does not support QUIC.|
 |OpenSSL|[CVE-2026-88822](https://openssl-library.org/news/vulnerabilities/#CVE-2026-88822)|11/10/2026|No|Not a problem for EDK2. EDK2 does not support QUIC.|
 |OpenSSL|[CVE-2026-88823](https://openssl-library.org/news/vulnerabilities/#CVE-2026-88823)|11/10/2026|No|Not a problem for EDK2. EDK2 does not support AES-GCM-SIV.|

@@ -12,6 +12,7 @@ This repository contains the documentation for TianoCore EDK II, structured as a
 | mdbook-admonish | 1.20.0 |
 | mdbook-mermaid | 0.15.0 |
 | mdbook-linkcheck | 0.7.7 |
+| Python | 3.x |
 
 Install mdBook and dependencies:
 
@@ -24,6 +25,8 @@ Or download pre-built binaries from the associated release pages:
 - [mdBook-admonish](https://github.com/tommilligan/mdbook-admonish/releases)
 - [mdBook-mermaid](https://github.com/badboy/mdbook-mermaid/releases)
 - [mdBook-linkcheck](https://github.com/Michael-F-Bryan/mdbook-linkcheck/releases)
+
+Install Python 3 separately; it is required by [the latest EDK II release preprocessor](./preprocessors/mdbook_latest_edk2_release.py).
 
 ### Build and Serve
 

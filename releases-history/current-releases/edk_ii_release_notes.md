@@ -1,4 +1,4 @@
-# edk2-stable202002 tag
+# [{{latest_edk2_release}}](https://github.com/tianocore/edk2/releases/tag/{{latest_edk2_release}}) tag
 
 ## New Features
 

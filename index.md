@@ -13,7 +13,7 @@ contribute to the community. Learn more on
 [TianoCore - Who We Are](community/support-onboarding/tianocore_who_we_are.md).
 
 The latest [stable tag](reference/external-resources/edk_ii.md#stable-tags) of EDK II is
-[edk2-stable202508](https://github.com/tianocore/edk2/releases/tag/edk2-stable202508).
+[{{latest_edk2_release}}](https://github.com/tianocore/edk2/releases/tag/{{latest_edk2_release}}).
 
 If you want to compile firmware or utilities, we recommend the [Getting Started with EDK
 II](development/tutorials-howto/getting_started_with_edk_ii.md) page. This provides an overview of downloading

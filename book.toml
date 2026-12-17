@@ -18,6 +18,9 @@ command = "mdbook-mermaid"
 command = "mdbook-admonish"
 assets_version = "3.0.2" # do not edit: managed by `mdbook-admonish install`
 
+[preprocessor.latest-edk2-release]
+command = "python preprocessors/mdbook_latest_edk2_release.py"
+
 [output.html]
 default-theme = "light"
 preferred-dark-theme = "navy"
